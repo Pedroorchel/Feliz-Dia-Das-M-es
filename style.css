@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.title-font {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero-bg {
+  background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)), 
+              url('https://source.unsplash.com/random/800x1200/?flowers,mother') center/cover no-repeat;
+}
+
+.card-hover {
+  transition: all 0.4s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+}
+
+.flower {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flor de Mãe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-pink-50 via-rose-50 to-purple-50">
+
+  <div class="max-w-md mx-auto min-h-screen shadow-2xl overflow-hidden bg-white/90 backdrop-blur-md">
+
+    <!-- HEADER -->
+    <header class="bg-white/95 shadow-md sticky top-0 z-50">
+      <div class="px-6 py-4 flex items-center justify-between border-b">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">❤️</span>
+          <h1 class="title-font text-2xl font-bold text-pink-600">Flor de Mãe</h1>
+        </div>
+        <div id="current-date" class="text-sm font-medium text-gray-500"></div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero-bg h-[420px] relative flex items-center justify-center text-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50"></div>
+      
+      <div class="relative z-10 px-6 text-white">
+        <div class="flex justify-center gap-6 mb-6">
+          <span class="text-6xl flower">🌷</span>
+          <span class="text-6xl flower" style="animation-delay: 1.2s;">🌸</span>
+          <span class="text-6xl flower" style="animation-delay: 2.8s;">🌺</span>
+        </div>
+        
+        <p class="text-rose-200 text-sm tracking-widest">10 DE MAIO DE 2026</p>
+        <h2 class="title-font text-5xl font-bold mt-2 leading-none drop-shadow-xl">
+          Feliz Dia das Mães!
+        </h2>
+        <p class="mt-4 text-lg text-rose-100">Para a mulher mais especial da minha vida</p>
+      </div>
+    </div>
+
+    <!-- NAVEGAÇÃO -->
+    <div class="flex justify-around py-4 bg-white border-b shadow-sm">
+      <a href="#" onclick="navigateTo('home')" class="flex flex-col items-center text-pink-500">
+        <i class="fa-solid fa-house text-2xl"></i>
+        <span class="text-xs mt-1">Início</span>
+      </a>
+      <a href="#" onclick="navigateTo('carta')" class="flex flex-col items-center text-purple-500">
+        <i class="fa-solid fa-envelope text-2xl"></i>
+        <span class="text-xs mt-1">Carta</span>
+      </a>
+      <a href="#" onclick="navigateTo('citacoes')" class="flex flex-col items-center text-amber-500">
+        <i class="fa-solid fa-quote-left text-2xl"></i>
+        <span class="text-xs mt-1">Frases</span>
+      </a>
+      <a href="#" onclick="navigateTo('galeria')" class="flex flex-col items-center text-rose-500">
+        <i class="fa-solid fa-images text-2xl"></i>
+        <span class="text-xs mt-1">Galeria</span>
+      </a>
+    </div>
+
+    <!-- CONTEÚDO -->
+    <div class="p-6 space-y-10 pb-24">
+
+      <section id="home" class="card-hover bg-gradient-to-br from-pink-50 to-purple-50 rounded-3xl p-8 text-center">
+        <p class="text-4xl mb-4">💖</p>
+        <h3 class="text-2xl font-semibold text-gray-800">Mamãe, você é meu maior presente.</h3>
+      </section>
+
+      <!-- CARTA -->
+      <section id="carta" class="space-y-6">
+        <h3 class="text-2xl font-semibold text-pink-600 flex items-center gap-3">
+          <i class="fa-solid fa-envelope"></i>
+          Uma carta para você
+        </h3>
+        
+        <div class="bg-white p-8 rounded-3xl shadow-md leading-relaxed text-gray-700 text-[17px]">
+          <p class="mb-6">Mamãe,</p>
+          
+          <p class="mb-6">
+            Hoje parei para pensar em tudo que você fez e ainda faz por mim. Quantas noites sem dormir, quantos sacrifícios, quantos sorrisos dados mesmo estando cansada.
+          </p>
+          
+          <p class="mb-6">
+            Você é minha maior inspiração. Seu amor é o lugar mais seguro que existe. Obrigado por me ensinar o verdadeiro significado de força, carinho e dedicação.
+          </p>
+          
+          <p class="mb-8">
+            Eu tenho muito orgulho de ser seu filho/filha. Se eu conseguir ser metade da pessoa que você é, já serei uma pessoa maravilhosa.
+          </p>
+          
+          <p class="text-center text-pink-600 font-medium text-lg">
+            Te amo hoje, amanhã e para sempre.<br>
+            Feliz Dia das Mães! 🌷❤️
+          </p>
+        </div>
+
+        <button onclick="copiarCarta()" 
+                class="w-full bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white py-4 rounded-3xl font-semibold text-lg shadow-lg flex items-center justify-center gap-3 transition-all">
+          <i class="fa-solid fa-copy"></i>
+          Copiar Carta
+        </button>
+      </section>
+
+      <section id="citacoes">
+        <h3 class="text-xl font-semibold text-gray-800 mb-6">Frases bonitas</h3>
+        <div class="space-y-6">
+          <div class="bg-white p-6 rounded-3xl shadow-md">
+            <p class="italic text-lg">"Mãe é aquele abraço que não precisa de motivo."</p>
+            <p class="text-right text-pink-500 text-sm mt-4">- Anônimo</p>
+          </div>
+          <div class="bg-white p-6 rounded-3xl shadow-md">
+            <p class="italic text-lg">"Deus não podia estar em todos os lugares, então criou as mães."</p>
+            <p class="text-right text-pink-500 text-sm mt-4">- Provérbio judeu</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria">
+        <h3 class="text-xl font-semibold text-gray-800 mb-6">Momentos inesquecíveis</h3>
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://source.unsplash.com/random/400x400/?mother,daughter" class="rounded-3xl w-full h-52 object-cover shadow-md" alt="">
+          <img src="https://source.unsplash.com/random/400x400/?family,love" class="rounded-3xl w-full h-52 object-cover shadow-md" alt="">
+          <img src="https://source.unsplash.com/random/400x400/?flowers,mom" class="rounded-3xl w-full h-52 object-cover shadow-md" alt="">
+          <img src="https://source.unsplash.com/random/400x400/?happy,mother" class="rounded-3xl w-full h-52 object-cover shadow-md" alt="">
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/95 border-t py-3">
+      <div class="flex justify-around text-pink-500">
+        <i onclick="navigateTo('home')" class="fa-solid fa-house text-3xl cursor-pointer"></i>
+        <i onclick="navigateTo('carta')" class="fa-solid fa-envelope text-3xl cursor-pointer"></i>
+        <i onclick="navigateTo('citacoes')" class="fa-solid fa-quote-left text-3xl cursor-pointer"></i>
+        <i onclick="navigateTo('galeria')" class="fa-solid fa-images text-3xl cursor-pointer"></i>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
